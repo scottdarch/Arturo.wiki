@@ -1,6 +1,6 @@
 (Also see the [Arturo homepage](http://32bits.io/Arturo/))
 
-## Why did Arturo rename ino when it forked?
+## Why did Arturo rename ino to ano when it forked?
 
 While I ([scottdarch](https://github.com/scottdarch)) did contact the [ino](http://inotool.org) maintainers and received a tacit blessing to fork ino I have not had extensive contact with them nor am I continuing to collaborate with them. As such I wanted to let them keep their own name space in case they changed their mind and resumed ino development.
 

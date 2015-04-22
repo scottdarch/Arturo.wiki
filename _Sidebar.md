@@ -1,0 +1,1 @@
+![Arturo Logo](http://32bits.io/Arturo/docs/ArturoLogo.png)

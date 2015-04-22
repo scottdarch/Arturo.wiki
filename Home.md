@@ -1,1 +1,3 @@
-Welcome to the Arturo wiki!
+## Table of Contents
+
+* [FAQs](https://github.com/scottdarch/Arturo/wiki/FAQ)

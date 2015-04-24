@@ -12,3 +12,11 @@ I also have a different philosophy governing Arturo development, namely; I'm evo
 ```
 
 This difference will be first manifest in Arturo 2.0 now in active development which is a 90% rewrite of the original ino codebase.
+
+## Why does Arturo exist when the Arduino IDE now [comes with its own commandline](https://github.com/arduino/Arduino/blob/master/build/shared/manpage.adoc)?
+
+The Arduino IDE has been evolving beyond a simple text editor to also being a general cross compilation toolchain. The recent modifications in 1.6.2 to implement their own [3rd party Hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification) reveal a direction for the arturo.cc project which promises to support many more hardware vendors and board variants in the Arduino toolchain.
+
+We like this direction and are supporting it by providing a second (as far as we know we're the second) implementation/consumer of the 3rd party hardware specification. For most standards one of the prerequisites to wider adoption is multiple, independent implementations of the standard and we hope to both encourage stabilization of the various boards, platforms, and programmers .txt formats and wider adoption of these conventions by hardware manufacturers (ano support for raspberry pi anyone?).
+
+Arturo is also purely python and gnu make whereas the Arduino command line still invokes Java. So ... because not Java.

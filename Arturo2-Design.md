@@ -1,5 +1,19 @@
 ![V2 python architecture.](https://raw.githubusercontent.com/scottdarch/Arturo/feature/ide_1_6_2/docs/architecturev2.png)
 
+## Governing Standards
+
+### Core
+
+* [Arduino15 3p Hardware](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5---3rd-party-Hardware-specification)
+* [Arduino IDE command line](https://github.com/arduino/Arduino/blob/master/build/shared/manpage.adoc)
+* [GNU Make](http://www.gnu.org/software/make/manual/make.html)
+* [Python 2.7](https://docs.python.org/2/)
+
+### Optional
+
+* [GNU gettext](https://www.gnu.org/software/gettext/manual/gettext.html)
+* [GNU bash](https://www.gnu.org/software/bash/manual/bash.html)
+
 ## Commands
 
 The following is a list of commands Arturo2 will support:

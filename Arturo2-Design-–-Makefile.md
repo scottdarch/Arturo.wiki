@@ -1,0 +1,1 @@
+![V2 Makefile architecture.](https://raw.githubusercontent.com/scottdarch/Arturo/feature/link/docs/architecturev2-makefile.png)

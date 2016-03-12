@@ -19,4 +19,6 @@ The Arduino IDE has been evolving beyond a simple text editor to also being a ge
 
 We like this direction and are supporting it by providing a second (as far as we know we're the second) implementation/consumer of the 3rd party hardware specification. For most standards one of the prerequisites to wider adoption is multiple, independent implementations of the standard and we hope to both encourage stabilization of the various boards, platforms, and programmers .txt formats and wider adoption of these conventions by hardware manufacturers (ano support for raspberry pi anyone?).
 
+Another reason is that the Arduino IDE/toolchain still severely limits the user's options in terms of code organization and structure, such as having one main sketch, having that main sketch in a folder of the same name, and having all source files in the same directory. Arturo provides strives for more flexibility, and allows for include folders, flags, and other settings that give you more control over how your code is organized.
+
 Arturo is also purely python and gnu make whereas the Arduino command line still invokes Java. So ... because not Java.
